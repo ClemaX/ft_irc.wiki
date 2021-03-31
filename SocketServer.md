@@ -1,1 +1,1 @@
-The `SocketServer` listens on a specified address and accepts incoming connections, mapping them according to their file-descriptor, using the `SocketConnection` returned by the implementation of the `onConnection` event.
+The `SocketServer` listens on a specified address and accepts incoming connections, mapping them according to their file-descriptor, using the [SocketConnection](SocketConnection) returned by the implementation of the `onConnection` event.
