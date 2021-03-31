@@ -1,0 +1,1 @@
+The `SocketConnection` provides an interface to the receive and send functions from the socket library.
