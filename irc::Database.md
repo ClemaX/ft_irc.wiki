@@ -1,0 +1,1 @@
+The `irc::Database` contains three maps to respectively store all servers, channels and clients existing in the network.
