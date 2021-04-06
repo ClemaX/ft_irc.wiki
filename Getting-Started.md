@@ -17,3 +17,9 @@ If brew is not yet installed on your system, execute:
 `ircserv` can be built using the command `make`.
 
 The c++ compiler can be specified using `make CXX=<compiler>`.
+
+# Configuration
+The default configuration file is named `ircserv.conf`.
+
+You can specify entries using the following syntax: `[KEY]=[VALUE];`.
+
