@@ -8,7 +8,6 @@ Currently the `ServerConfig` handles following entries:
 - `PORT`: IRC-server listen port 
 - `PASS`: IRC connection password
 - `MOTD`: Message of the day
-
 - `HOSTNAME`: IRC-server hostname
 
 ***
