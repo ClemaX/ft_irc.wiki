@@ -14,6 +14,5 @@ There are several functions used to manipulate network format numbers:
 * inet_pton: Convert a presentation format address to network format.
 * inet_aton: Interpret string as an internet address.
 * inet_ntop: Convert an address from network format to presentation format.
-
 * getprotobyname: Get a network protocol by name.
 * gethostbyname: Get a network host's address from its hostname.
