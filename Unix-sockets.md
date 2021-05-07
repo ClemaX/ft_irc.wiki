@@ -11,7 +11,8 @@ There are several functions used to manipulate sockets:
 * bind: Bind a socket to a name.
 * connect: Initiate a connection to another socket's address.
 * listen: Listen for incoming socket connections on the bound address.
-* 
+* accept: Accept an incoming socket connection and get an associated file-descriptor.
+* htons: Convert values from host to network byte order.
 
 There are several functions used to manipulate network format numbers:
 * inet_aton, inet_addr, inet_network: Interpret strings representing numbers in the internet standard '.' notation.
