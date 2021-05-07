@@ -20,7 +20,7 @@ All values default to an empty string, except `HOSTNAME` which defaults to `::`.
 The constructor can either be called with a filename, an input stream, or command line arguments.
 If no arguments are specified, the configuration file is loaded from the default path `ircserv.conf`.
 
-# Example hostnames:
+### Example hostnames:
 - `localhost`
 - `127.0.0.1`
 - `0.0.0.0`
