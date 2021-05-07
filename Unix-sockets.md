@@ -1,6 +1,6 @@
-Unix sockets provide a way to send data over network interfaces.
+Unix sockets provide a way to send data between processes and network interfaces.
 
-A socket connection has an address, composed of an IP address and a port.
+A socket connection has a protocol and an address. For internet communication, addresses are composed of an IP address and a port.
 Computers can open multiple connections to and from the same addresses using different ports.
 
 There are several functions used to manipulate sockets:
@@ -8,6 +8,10 @@ There are several functions used to manipulate sockets:
 * setsockopt: Set socket stream options.
 * getsockopt: Get socket stream options.
 * getsockname: Get the socket's associated name.
+* bind: Bind a socket to a name.
+* connect: Initiate a connection to another socket's address.
+* listen: Listen for incoming socket connections on the bound address.
+* 
 
 There are several functions used to manipulate network format numbers:
 * inet_aton, inet_addr, inet_network: Interpret strings representing numbers in the internet standard '.' notation.
@@ -16,3 +20,7 @@ There are several functions used to manipulate network format numbers:
 * inet_ntop: Convert an address from network format to presentation format.
 * getprotobyname: Get a network protocol by name.
 * gethostbyname: Get a network host's address from its hostname.
+* getaddrinfo: A more flexible replacement to gethostbyname and getservbyname.
+* freeaddrinfo: Releases memory allocated by getaddrinfo.
+
+
