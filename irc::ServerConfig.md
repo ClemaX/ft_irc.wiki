@@ -3,13 +3,9 @@ Currently the `ServerConfig` handles following entries:
 - `NETPASS`: IRC-network password
 - `NETPORT`: IRC-network port
 
-***
-
 - `PORT`: IRC-server listen port 
 - `PASS`: IRC connection password
 - `MOTD`: Message of the day
-
-***
 
 - `HOSTNAME`: IRC-server hostname
 
