@@ -8,5 +8,5 @@ USER & NICK
 - Run some client and test NICK & USER functionality [ok]
 - Test USER replies [ok]
 - Test CLIENT replies [ok]
-- NICK changes it nickname in all the clinets [ok]
-- USER can be use twice once registration [ok]
+- NICK changes it nickname in all the clients [ok]
+- USER can't be use twice once registration [ok]
