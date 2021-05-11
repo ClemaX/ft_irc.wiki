@@ -10,3 +10,13 @@ USER & NICK
 - Test CLIENT replies [ok]
 - NICK changes it nickname in all the clients [ok]
 - USER can't be use twice once registration [ok]
+
+
+***
+
+
+CHANNELS
+- JOIN
+- []
+- []
+- []
