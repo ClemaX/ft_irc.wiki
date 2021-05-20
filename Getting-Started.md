@@ -23,3 +23,9 @@ The default configuration file is named `ircserv.conf`.
 
 You can specify entries using the following syntax: `[KEY]=[VALUE];`.
 
+# SSL Certificates
+The default configuration file tries to load an SSL certificate and key at `cert.pem` and `key.pem` respectively.
+A self-signed certificate can be generated using openssl:
+```sh
+openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365 -nodes -subj "/CN=localhost"
+```
