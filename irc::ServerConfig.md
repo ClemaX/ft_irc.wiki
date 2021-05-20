@@ -9,8 +9,11 @@ Currently the `ServerConfig` handles following entries:
 - `MOTD`: Message of the day
 ***
 - `SSLPORT`: Optional IRC-server secure listen port
-- `SSLCERT`: SSL certificate in PEM format
-- `SSLKEY`: SSL private key in PEM format
+- `SSLCERT`: SSL certificate filepath in PEM format
+- `SSLKEY`: SSL private-key filepath in PEM format
+***
+- `LOGFILE`: Log filepath
+- `LOGLEVEL`: Minimal log level (`DEBUG`, `INFO`, `WARNING`, `ERROR`)
 
 Optional arguments have default values.
 
