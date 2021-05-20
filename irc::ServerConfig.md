@@ -3,15 +3,16 @@ Currently the `ServerConfig` handles following entries:
 - `NETPASS`: IRC-network password
 - `NETPORT`: IRC-network port
 ***
+- `HOSTNAME`: IRC-server hostname
 - `PORT`: IRC-server listen port 
 - `PASS`: IRC connection password
 - `MOTD`: Message of the day
 ***
-- `HOSTNAME`: IRC-server hostname
+- `SSLPORT`: Optional IRC-server secure listen port
+- `SSLCERT`: SSL certificate in PEM format
+- `SSLKEY`: SSL private key in PEM format
 
-***
-
-All values default to an empty string, except `HOSTNAME` which defaults to `::`.
+Optional arguments have default values.
 
 The constructor can either be called with a filename, an input stream, or command line arguments.
 If no arguments are specified, the configuration file is loaded from the default path `ircserv.conf`.
